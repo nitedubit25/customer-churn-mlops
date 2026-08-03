@@ -1,6 +1,0 @@
-tenure,monthly_charges,total_charges,support_calls,payment_delay_days,contract_type,addon_services_count,churn
-1,70.5,70.5,3,15,Month-to-month,1,1
-24,20.1,482.4,0,0,Two year,3,0
-12,55.0,660.0,1,5,One year,2,0
-48,90.0,4320.0,0,0,Two year,4,0
-2,85.0,170.0,4,20,Month-to-month,0,1
