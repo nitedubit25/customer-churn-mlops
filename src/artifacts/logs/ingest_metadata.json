@@ -1,0 +1,7 @@
+{
+    "timestamp": "2026-07-27T18:54:15.301493",
+    "source_file": "training_data.csv",
+    "rows_ingested": 5000,
+    "total_master_rows": 5005,
+    "status": "SUCCESS"
+}

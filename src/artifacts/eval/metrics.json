@@ -1,0 +1,13 @@
+{
+    "model_name": "LogisticRegression_Baseline",
+    "baseline_auc": 0.7749630286897368,
+    "candidate_auc": 0.7532830523513754,
+    "promoted_metrics": {
+        "roc_auc": 0.7749630286897368,
+        "f1_score": 0.1348314606741573,
+        "precision": 0.7058823529411765,
+        "recall": 0.07453416149068323
+    },
+    "promoted": true,
+    "model_version": "v1.0.0"
+}
